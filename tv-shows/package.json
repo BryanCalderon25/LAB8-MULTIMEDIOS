@@ -1,0 +1,25 @@
+{
+  "name": "tv-show-explorer",
+  "version": "1.0.0",
+  "description": "A futuristic TV show explorer using TVMaze API",
+  "main": "src/js/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "serve src",
+    "dev": "vite"
+  },
+  "keywords": [
+    "javascript",
+    "api",
+    "tvmaze",
+    "asynchrony"
+  ],
+  "author": "Antigravity",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.0.0"
+  },
+  "dependencies": {
+    "servor": "^4.0.2"
+  }
+}
