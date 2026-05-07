@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎬 TV SHOW EXPLORER | Descubre tus series favoritas</title>
+    <meta name="description" content="Explora las mejores series de televisión, temporadas y episodios con TV SHOW EXPLORER. Diseño futurista y datos en tiempo real.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/index.css">
+</head>
+<body>
+    <div id="app">
+        <header class="hero">
+            <div class="container">
+                <h1 class="glitch-text">TV SHOW EXPLORER</h1>
+                <p class="subtitle">Descubre el universo de la televisión en un solo lugar</p>
+                
+                <form id="search-form" class="search-container">
+                    <div class="input-wrapper">
+                        <input 
+                            type="text" 
+                            id="search-input" 
+                            placeholder="Busca una serie (ej: Breaking Bad, Dark...)" 
+                            autocomplete="off"
+                        >
+                        <button type="submit" id="search-btn">
+                            <span>BUSCAR</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </header>
+
+        <main class="container">
+            <section id="results-section">
+                <div id="status-container"></div>
+                <div id="shows-grid" class="shows-grid">
+                    <!-- Cards will be injected here -->
+                </div>
+            </section>
+        </main>
+
+        <footer class="main-footer">
+            <p>&copy; 2026 TV SHOW EXPLORER - Creado con ❤️ y JavaScript Vanilla</p>
+            <p class="api-credit">Datos proporcionados por <a href="https://www.tvmaze.com/api" target="_blank">TVMaze API</a></p>
+        </footer>
+
+        <!-- Modal -->
+        <div id="modal-container" class="modal-overlay hidden">
+            <div class="modal-content glass">
+                <button id="close-modal" class="close-btn">&times;</button>
+                <div id="modal-body">
+                    <!-- Detail content injected here -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Loader Component -->
+        <div id="global-loader" class="loader-overlay hidden">
+            <div class="spinner"></div>
+            <p>Cargando datos del multiverso...</p>
+        </div>
+
+        <!-- Toast Notifications -->
+        <div id="toast-container"></div>
+    </div>
+
+    <!-- Scripts -->
+    <script type="module" src="js/index.js"></script>
+</body>
+</html>
